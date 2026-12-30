@@ -1,0 +1,22 @@
+# Default deny. Only these source and setup files belong in the repository.
+*
+!/.gitignore
+!/README.md
+!/aggregate_check.R
+!/bootstrap_check.py
+!/controls.py
+!/design.py
+!/design_summary.py
+!/engine.py
+!/figures.py
+!/independent.R
+!/prepare.py
+!/requirements.txt
+!/run.py
+!/sample_size_calc.R
+!/sample_size_calc.py
+!/summarize.py
+!/synthetic.py
+!/tables.py
+!/test_design.py
+!/validation.py
